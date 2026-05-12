@@ -1,0 +1,29 @@
+{
+  "skill_name": "translate-to-zh-tw",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "幫我翻譯這段文字：\n\nThis is a simple example of how to use our software. Click the button to download the application and install it on your computer. If you have any questions, please contact our support team via email.",
+      "expected_output": "將英文翻譯成台灣繁體中文，使用台灣慣用詞彙（如「軟體」而非「軟件」、「電腦」而非「計算機」、「下載」、「按一下」等）",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "把这段简体中文翻译成台湾用的繁体中文：\n\n软件开发是一个复杂的过程。程序员需要使用各种工具来完成工作，包括代码编辑器、数据库管理系统和服务器配置工具。视频教程可以帮助初学者快速入门。",
+      "expected_output": "將簡體中文翻譯成台灣繁體中文，將「软件」改為「軟體」、「程序员」改為「工程師」、「数据库」改為「資料庫」、「服务器」改為「伺服器」、「视频」改為「影片」等",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "以下の日本語を台湾の繁体字中国語に翻訳してください：\n\nこのアプリケーションは、ユーザーがファイルを簡単に管理できるように設計されています。フォルダを作成し、ファイルをドラッグアンドドロップで整理することができます。",
+      "expected_output": "將日文翻譯成台灣繁體中文，使用自然流暢的台灣中文表達",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "請翻譯以下 Markdown 文件內容（英文翻繁體中文），並保留所有 Markdown 格式：\n\n# Getting Started\n\nWelcome to our **documentation**! This guide will help you:\n\n- Install the software\n- Configure your settings\n- Connect to the database\n\n> **Note:** Make sure to backup your data before proceeding.\n\n```bash\nnpm install my-package\n```",
+      "expected_output": "翻譯 Markdown 文件的文字部分，保留所有格式符號（#、**、-、```等），使用台灣繁體中文",
+      "files": []
+    }
+  ]
+}

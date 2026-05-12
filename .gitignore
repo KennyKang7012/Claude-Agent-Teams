@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 翻譯評估暫存檔（eval workspace）
+.claude/skills/translate-to-zh-tw-workspace/
+
+# Claude Code 記憶檔（個人設定，不入版控）
+.claude/memory/
+
+# 編輯器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 環境
+.env
+*.log
